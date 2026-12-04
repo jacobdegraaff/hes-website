@@ -1,6 +1,6 @@
 {
- "meta.blog-sprila-2027.html.title": "SPRILA 2027: a new round of charging infrastructure funding for hotels · Lemnion",
- "meta.blog-sprila-2027.html.description": "The SPRILA scheme is expected to reopen at the end of January 2027. The 2026 budget is oversubscribed. What the new round means for charging points and batteries at your hotel.",
+ "meta.blog-sprila-2027.html.title": "SPRILA 2026 is oversubscribed: the waiting list and what follows · Lemnion",
+ "meta.blog-sprila-2027.html.description": "The SPRILA budget for 2026 is oversubscribed. How the waiting list and the carry-over rule work, and what you can still do before 18 December.",
  "blog-sprila.intro": "The budget for charging infrastructure in the current SPRILA round has been oversubscribed since 20 November 2026. Anyone who still wanted a grant this autumn for charging points in the car park now joins a waiting list. The new round is expected to open at the end of January 2027. For hotels preparing their car park for electric guests and staff, that is the moment to get the application ready. Below you can read exactly what has changed, what is coming in 2027 and what to watch out for.",
  "blog-sprila.kort-li1": "The budget for charging stations and batteries in the 2026 round is oversubscribed. Applications are still possible, but are processed in order of receipt.",
  "blog-sprila.kort-li2": "The SPRILA is expected to reopen at the end of January 2027. Budget has been reserved through 2030.",
@@ -84,7 +84,7 @@
  "blog-sprila.cta-h3": "Want to know what is possible at your location?",
  "blog-sprila.cta-p": "In twenty minutes we look at your car park, your grid connection and your plans.",
  "blog-sprila.cta-btn": "Schedule an introduction →",
- "blog-sprila.h1": "SPRILA 2027: what the new round means for hotels",
+ "blog-sprila.h1": "SPRILA 2026 is oversubscribed: the waiting list and what follows",
  "blog-sprila.sub": "The 2026 budget is oversubscribed and the new round is expected to open at the end of January 2027. What that means for charging points and batteries in your car park.",
  "blog-sprila.by": "Written by",
  "blog-sprila.role": "Founder, Lemnion",
@@ -92,5 +92,6 @@
  "blog-sprila.kort-h3": "In short",
  "blog-sprila.label": "Keep reading",
  "blog-sprila.rl1": "Also read: EPBD IV, mandatory charging infrastructure for hotels",
- "blog-sprila.rl2": "Discover the grants for charging infrastructure"
+ "blog-sprila.rl2": "Discover the grants for charging infrastructure",
+ "blog-sprila.update-note": "The rules for 2027 have been published. Read the <a href=\"/en/blog-sprila-2027-regels\" style=\"color:var(--green-secondary);font-weight:600;\">new round</a>: amounts, bonus and order obligation."
 }
